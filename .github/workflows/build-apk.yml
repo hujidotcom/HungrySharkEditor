@@ -1,10 +1,11 @@
+
 name: Build Android APK
 
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'HungrySharkEditor-0.1-source.zip'
+      - 'HungrySharkEditor-0.2-fixed-source.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -27,7 +28,7 @@ jobs:
 
       - name: Extract source
         run: |
-          unzip -q HungrySharkEditor-0.1-source.zip
+          unzip -q HungrySharkEditor-0.2-fixed-source.zip
           cp -a HungrySharkEditor/. .
 
       - name: Show Gradle config
